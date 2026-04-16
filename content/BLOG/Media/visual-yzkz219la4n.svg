@@ -1,0 +1,63 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: 'Pretendard', sans-serif; font-size: 40px; font-weight: 700; fill: #2d2d2d; }
+      .label { font-family: 'Pretendard', sans-serif; font-size: 26px; font-weight: 600; fill: #2d2d2d; }
+      .step-num { font-family: 'Pretendard', sans-serif; font-size: 20px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4285F4"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="800" fill="#F4F5F4"/>
+
+  <!-- TITLE ZONE -->
+  <text x="700" y="110" class="title" text-anchor="middle">Google Analytics 자유 형식 탐색 프로세스</text>
+
+  <!-- VIZ ZONE -->
+  <!-- Step 1: Blank -->
+  <g transform="translate(100, 250)">
+    <rect width="240" height="300" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="80" y="80" width="80" height="80" rx="40" fill="#E8F0FE"/>
+    <text x="120" y="240" class="label" text-anchor="middle">빈 탐색 시작</text>
+    <circle cx="120" cy="40" r="20" fill="#4285F4"/>
+    <text x="120" y="47" class="step-num" text-anchor="middle">1</text>
+  </g>
+
+  <!-- Step 2: Variables -->
+  <g transform="translate(420, 250)">
+    <rect width="240" height="300" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+    <rect x="60" y="80" width="120" height="100" rx="8" fill="#F1F3F4" stroke="#4285F4" stroke-width="2"/>
+    <text x="120" y="240" class="label" text-anchor="middle">변수 추가</text>
+    <circle cx="120" cy="40" r="20" fill="#4285F4"/>
+    <text x="120" y="47" class="step-num" text-anchor="middle">2</text>
+  </g>
+
+  <!-- Step 3: Drag & Drop -->
+  <g transform="translate(740, 250)">
+    <rect width="240" height="300" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+    <path d="M 120 80 L 120 180 M 100 130 L 140 130" stroke="#4285F4" stroke-width="4" stroke-linecap="round"/>
+    <text x="120" y="240" class="label" text-anchor="middle">탭 설정 배치</text>
+    <circle cx="120" cy="40" r="20" fill="#4285F4"/>
+    <text x="120" y="47" class="step-num" text-anchor="middle">3</text>
+  </g>
+
+  <!-- Step 4: Filters -->
+  <g transform="translate(1060, 250)">
+    <rect width="240" height="300" rx="12" fill="#ffffff" filter="url(#shadow)"/>
+    <path d="M 80 80 L 160 80 L 140 120 L 100 120 Z" fill="#E8F0FE" stroke="#4285F4" stroke-width="2"/>
+    <text x="120" y="240" class="label" text-anchor="middle">필터 및 세그먼트</text>
+    <circle cx="120" cy="40" r="20" fill="#4285F4"/>
+    <text x="120" y="47" class="step-num" text-anchor="middle">4</text>
+  </g>
+
+  <!-- Connectors -->
+  <line x1="340" y1="400" x2="420" y2="400" stroke="#4285F4" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="660" y1="400" x2="740" y2="400" stroke="#4285F4" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="980" y1="400" x2="1060" y2="400" stroke="#4285F4" stroke-width="3" marker-end="url(#arrow)"/>
+
+</svg>

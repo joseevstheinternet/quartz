@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: 'Pretendard', sans-serif; font-size: 40px; font-weight: 700; fill: #2d2d2d; }
+      .label { font-family: 'Pretendard', sans-serif; font-size: 26px; font-weight: 600; fill: #2d2d2d; }
+      .box { fill: #ffffff; stroke: #d1d5db; stroke-width: 2; rx: 12; filter: url(#shadow); }
+      .accent { fill: #4285F4; }
+      .secondary { fill: #FBBC05; }
+    </style>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="800" fill="#F4F5F4"/>
+
+  <!-- TITLE ZONE -->
+  <text x="700" y="110" class="title" text-anchor="middle">Google Analytics 데이터 분석 구조</text>
+
+  <!-- VIZ ZONE -->
+  <!-- Filtering Section -->
+  <rect x="100" y="250" width="540" height="350" class="box"/>
+  <rect x="130" y="280" width="480" height="40" rx="6" fill="#f3f4f6"/>
+  <rect x="130" y="340" width="480" height="200" rx="6" fill="#f9fafb" stroke="#e5e7eb" stroke-dasharray="4"/>
+  <rect x="150" y="360" width="440" height="30" rx="4" class="accent" fill-opacity="0.2"/>
+  <text x="370" y="630" class="label">데이터 필터링</text>
+
+  <!-- Comparison Section -->
+  <rect x="760" y="250" width="540" height="350" class="box"/>
+  <rect x="790" y="280" width="230" height="260" rx="6" fill="#f3f4f6"/>
+  <rect x="1040" y="280" width="230" height="260" rx="6" class="secondary" fill-opacity="0.15"/>
+  <text x="1030" y="630" class="label">데이터 비교</text>
+
+  <!-- Process Arrows -->
+  <path d="M 370 200 L 370 230" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M 1030 200 L 1030 230" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)"/>
+  
+  <text x="370" y="190" class="label" style="font-size: 22px;">조건 추가</text>
+  <text x="1030" y="190" class="label" style="font-size: 22px;">세그먼트 추가</text>
+
+</svg>

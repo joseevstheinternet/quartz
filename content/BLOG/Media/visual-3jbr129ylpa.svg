@@ -1,0 +1,48 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: 'Pretendard', sans-serif; font-size: 40px; font-weight: 700; fill: #2d2d2d; }
+      .label { font-family: 'Pretendard', sans-serif; font-size: 26px; font-weight: 600; fill: #2d2d2d; }
+      .node { fill: #ffffff; stroke: #d1d5db; stroke-width: 2px; }
+      .arrow { stroke: #9ca3af; stroke-width: 3px; fill: none; }
+      .highlight { fill: #2563eb; }
+    </style>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9ca3af"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="800" fill="#F4F5F4"/>
+
+  <!-- TITLE ZONE -->
+  <text x="700" y="110" class="title" text-anchor="middle">Google Analytics 전환 추적 프로세스</text>
+
+  <!-- VIZ ZONE -->
+  <g transform="translate(0, 180)">
+    <!-- Node 1: Event Identification -->
+    <rect x="120" y="150" width="280" height="160" rx="12" class="node" filter="url(#shadow)"/>
+    <circle cx="260" cy="180" r="25" fill="#dbeafe"/>
+    <text x="260" y="260" class="label" text-anchor="middle">핵심 이벤트 식별</text>
+
+    <!-- Node 2: GA Configuration -->
+    <rect x="560" y="150" width="280" height="160" rx="12" class="node" filter="url(#shadow)"/>
+    <rect x="685" y="155" width="50" height="50" rx="8" class="highlight"/>
+    <text x="700" y="260" class="label" text-anchor="middle">전환 설정</text>
+
+    <!-- Node 3: Optimization & Growth -->
+    <rect x="1000" y="150" width="280" height="160" rx="12" class="node" filter="url(#shadow)"/>
+    <path d="M1140 190 L1160 170 L1180 190 L1160 210 Z" fill="#16a34a"/>
+    <text x="1140" y="260" class="label" text-anchor="middle">수익 최적화</text>
+
+    <!-- Connectors -->
+    <line x1="400" y1="230" x2="540" y2="230" class="arrow" marker-end="url(#arrowhead)"/>
+    <line x1="840" y1="230" x2="980" y2="230" class="arrow" marker-end="url(#arrowhead)"/>
+    
+    <!-- Decorative elements -->
+    <path d="M120 350 C 700 450, 700 450, 1280 350" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
+    <text x="700" y="480" class="label" style="fill: #6b7280; font-size: 22px;" text-anchor="middle">데이터 기반 의사결정 루프</text>
+  </g>
+</svg>

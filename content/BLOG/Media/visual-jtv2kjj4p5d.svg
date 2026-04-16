@@ -1,0 +1,45 @@
+<svg viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-family: 'Pretendard', sans-serif; font-size: 40px; font-weight: 700; fill: #2d2d2d; }
+      .label { font-family: 'Pretendard', sans-serif; font-size: 26px; font-weight: 600; fill: #2d2d2d; }
+      .sub-label { font-family: 'Pretendard', sans-serif; font-size: 22px; font-weight: 500; fill: #555; }
+    </style>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1400" height="800" fill="#F4F5F4"/>
+
+  <!-- TITLE ZONE -->
+  <text x="700" y="110" class="title" text-anchor="middle">Google Analytics 보고서 구조</text>
+
+  <!-- VIZ ZONE -->
+  <!-- Real-time -->
+  <rect x="100" y="220" width="240" height="450" rx="12" fill="#E8F5E9" stroke="#4CAF50" stroke-width="2" filter="url(#shadow)"/>
+  <text x="220" y="270" class="label" text-anchor="middle">실시간</text>
+  <circle cx="220" cy="350" r="40" fill="#4CAF50"/>
+  <text x="220" y="450" class="sub-label" text-anchor="middle">현재 활동</text>
+
+  <!-- Lifecycle -->
+  <rect x="400" y="220" width="500" height="450" rx="12" fill="#E3F2FD" stroke="#2196F3" stroke-width="2" filter="url(#shadow)"/>
+  <text x="650" y="270" class="label" text-anchor="middle">라이프사이클</text>
+  <rect x="430" y="320" width="210" height="140" rx="8" fill="#ffffff" stroke="#BBDEFB"/>
+  <text x="535" y="395" class="sub-label" text-anchor="middle">획득</text>
+  <rect x="660" y="320" width="210" height="140" rx="8" fill="#ffffff" stroke="#BBDEFB"/>
+  <text x="765" y="395" class="sub-label" text-anchor="middle">참여도</text>
+  <rect x="430" y="480" width="210" height="140" rx="8" fill="#ffffff" stroke="#BBDEFB"/>
+  <text x="535" y="555" class="sub-label" text-anchor="middle">수익 창출</text>
+  <rect x="660" y="480" width="210" height="140" rx="8" fill="#ffffff" stroke="#BBDEFB"/>
+  <text x="765" y="555" class="sub-label" text-anchor="middle">유지율</text>
+
+  <!-- User -->
+  <rect x="960" y="220" width="340" height="450" rx="12" fill="#FFF3E0" stroke="#FF9800" stroke-width="2" filter="url(#shadow)"/>
+  <text x="1130" y="270" class="label" text-anchor="middle">사용자</text>
+  <rect x="990" y="320" width="280" height="140" rx="8" fill="#ffffff" stroke="#FFE0B2"/>
+  <text x="1130" y="395" class="sub-label" text-anchor="middle">인구 통계</text>
+  <rect x="990" y="480" width="280" height="140" rx="8" fill="#ffffff" stroke="#FFE0B2"/>
+  <text x="1130" y="555" class="sub-label" text-anchor="middle">기술 환경</text>
+
+</svg>
